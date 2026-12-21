@@ -1,0 +1,92 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/category: streaming-messaging
+  artifacthub.io/links: |
+    - name: Jitsi-Scaler GitHub
+      url: https://github.com/jitsi-contrib/jitsi-scaler
+    - name: Jitsi Meet
+      url: https://jitsi.org/jitsi-meet/
+    - name: Jitsi Meet Documentation
+      url: https://jitsi.github.io/handbook/docs/intro/
+    - name: Jitsi-Helm GitHub
+      url: https://github.com/jitsi-contrib/jitsi-helm
+apiVersion: v2
+appVersion: 3.16.0
+dependencies:
+- - alias: shard0
+  condition: shard0.enabled
+  name: jitsi-meet
+  repository: oci://ghcr.io/jitsi-contrib
+  version: 3.16.0
+- - alias: shard1
+  condition: shard1.enabled
+  name: jitsi-meet
+  repository: oci://ghcr.io/jitsi-contrib
+  version: 3.16.0
+- - alias: shard2
+  condition: shard2.enabled
+  name: jitsi-meet
+  repository: oci://ghcr.io/jitsi-contrib
+  version: 3.16.0
+- - alias: shard3
+  condition: shard3.enabled
+  name: jitsi-meet
+  repository: oci://ghcr.io/jitsi-contrib
+  version: 3.16.0
+- - alias: shard4
+  condition: shard4.enabled
+  name: jitsi-meet
+  repository: oci://ghcr.io/jitsi-contrib
+  version: 3.16.0
+- - alias: shard5
+  condition: shard5.enabled
+  name: jitsi-meet
+  repository: oci://ghcr.io/jitsi-contrib
+  version: 3.16.0
+- - alias: shard6
+  condition: shard6.enabled
+  name: jitsi-meet
+  repository: oci://ghcr.io/jitsi-contrib
+  version: 3.16.0
+- - alias: shard7
+  condition: shard7.enabled
+  name: jitsi-meet
+  repository: oci://ghcr.io/jitsi-contrib
+  version: 3.16.0
+- - alias: shard8
+  condition: shard8.enabled
+  name: jitsi-meet
+  repository: oci://ghcr.io/jitsi-contrib
+  version: 3.16.0
+- - alias: shard9
+  condition: shard9.enabled
+  name: jitsi-meet
+  repository: oci://ghcr.io/jitsi-contrib
+  version: 3.16.0
+description: Horizontal scaling and high availability for Jitsi Meet
+icon: https://jitsi-contrib.github.io/jitsi-helm/jitsi-meet.png
+name: jitsi-scaler
+type: application
+version: 1.21.0
+
+...
+files:
+  jitsi-scaler-1.21.0.tgz: sha256:7738ac590cd8d058099ab33fc1af66a8a78c5da889e22a0a4496dc4a0ff38b85
+-----BEGIN PGP SIGNATURE-----
+
+wsFcBAEBCgAQBQJrKU08CRCMkGqlTqyzCgAAKyoQABwX4D+PUnUdLNuD+Yy/qseM
+QIJgva55hE19UbrTEbfBZHH3wbVU3qcUtGdzTAIvhQoqi88l3A0r2li6eDt4tdY3
+YX/xKo12RXU5uDH76snVoGkbr/WoNbI5fku0wDBsWSPpOHajoXEY8S4UhsUhpzRV
+lt61ub5tm5Hy53ZnLiSbamF6nC8oOrSaGR5ziZdLQNlN3WRWrcRsXQNz3hStMKH3
+g1U1jA1lohYBZjR7les190G5sZaOKqPFuYCvvd8uSTLS47zh9ip/5WbhQCenXzcS
+lp/D1Y6rhWZzR7+CfJTtTgQINvPc0zUeHgK30l5c6k3Ho1Zka6j26bH7UO4zuo5Z
+z+ngVrt28nIPlSAmf5wwhtY4Wtg2PXyUN0H6eZfmtONIExkChvO2CjglFXvBWon3
+4Bhw5OYl08DvqJXd+w90ZNaCFym77slEhWNdErFk+319yGexOqbHQia7REy27Tw1
+Jw3Ha999qjkPQ9/lsjxeFoTXC5UqAptLhSNhhhzs+AVuzedRWv90cITcNfW1d+Jy
+KJC0sZxCJztlp3rcTiR7m9Y4pmaKGeZh67Du006sU6p8KaOsbgqh87Ba/y+thIYE
+CzqObf0WFV70AFcQFifr5K8huaN/oocyY/WCxNQ5KlTav/y++4d8B6+L9SG7kL1V
+z2EsanH3/ImF9/NiXdsY
+=4T6u
+-----END PGP SIGNATURE-----
