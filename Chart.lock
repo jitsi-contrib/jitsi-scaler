@@ -1,33 +1,33 @@
 dependencies:
 - name: jitsi-meet
   repository: oci://ghcr.io/jitsi-contrib
-  version: 3.16.0
+  version: 3.17.0
 - name: jitsi-meet
   repository: oci://ghcr.io/jitsi-contrib
-  version: 3.16.0
+  version: 3.17.0
 - name: jitsi-meet
   repository: oci://ghcr.io/jitsi-contrib
-  version: 3.16.0
+  version: 3.17.0
 - name: jitsi-meet
   repository: oci://ghcr.io/jitsi-contrib
-  version: 3.16.0
+  version: 3.17.0
 - name: jitsi-meet
   repository: oci://ghcr.io/jitsi-contrib
-  version: 3.16.0
+  version: 3.17.0
 - name: jitsi-meet
   repository: oci://ghcr.io/jitsi-contrib
-  version: 3.16.0
+  version: 3.17.0
 - name: jitsi-meet
   repository: oci://ghcr.io/jitsi-contrib
-  version: 3.16.0
+  version: 3.17.0
 - name: jitsi-meet
   repository: oci://ghcr.io/jitsi-contrib
-  version: 3.16.0
+  version: 3.17.0
 - name: jitsi-meet
   repository: oci://ghcr.io/jitsi-contrib
-  version: 3.16.0
+  version: 3.17.0
 - name: jitsi-meet
   repository: oci://ghcr.io/jitsi-contrib
-  version: 3.16.0
-digest: sha256:e1ea067438be85442400e2995e6ae41c16743490da580ed393be44afd6cef746
-generated: "2026-12-21T19:00:26.786217604+03:00"
+  version: 3.17.0
+digest: sha256:3ea209c218d09d851af34aed214aa4108012a04263292fe31db94160c8587778
+generated: "2026-12-22T16:42:01.72327367+03:00"
